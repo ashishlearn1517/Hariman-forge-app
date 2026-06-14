@@ -1,0 +1,9 @@
+<svg width="420" height="112" viewBox="0 0 420 112" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Hariman Forge application logo</title>
+  <desc id="desc">HF icon beside Hariman Forge wordmark.</desc>
+  <rect width="420" height="112" rx="16" fill="#0A0F14"/>
+  <image href="/brand/hf-icon.svg" x="16" y="16" width="80" height="80"/>
+  <text x="112" y="54" fill="#E7ECEF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0">Hariman</text>
+  <text x="264" y="54" fill="#2DA8FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0">Forge</text>
+  <text x="114" y="78" fill="#8F9BA8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0">Industrial ERP Foundation</text>
+</svg>

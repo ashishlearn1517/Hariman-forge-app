@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HarimanForge.Api/HarimanForge.Api.csproj" />
+  <Project Path="HarimanForge.Application/HarimanForge.Application.csproj" />
+  <Project Path="HarimanForge.Domain/HarimanForge.Domain.csproj" />
+  <Project Path="HarimanForge.Infrastructure/HarimanForge.Infrastructure.csproj" />
+</Solution>

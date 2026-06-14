@@ -1,0 +1,12 @@
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\bin\Debug\net9.0\HarimanForge.Domain.deps.json
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\bin\Debug\net9.0\HarimanForge.Domain.dll
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\bin\Debug\net9.0\HarimanForge.Domain.pdb
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.csproj.AssemblyReference.cache
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.AssemblyInfoInputs.cache
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.AssemblyInfo.cs
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.csproj.CoreCompileInputs.cache
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.dll
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\refint\HarimanForge.Domain.dll
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\HarimanForge.Domain.pdb
+D:\Work\Hariman-forge\Hariman-forge-app\HarimanForge.Domain\obj\Debug\net9.0\ref\HarimanForge.Domain.dll
